@@ -1,0 +1,26 @@
+# Original scratch notebook & local paper PDF
+skillLevel.ipynb
+CRAS_2025___Does_Surgical_Skill_Level_Affect_Automated_Gesture_Recognition__An_LSTM_Case_Study.pdf
+
+# Datasets, checkpoints, and generated outputs
+data/
+checkpoints/
+results/
+figures/
+*.pkl
+*.keras
+*.h5
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
